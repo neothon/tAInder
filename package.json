@@ -1,0 +1,9 @@
+{
+  "name": "tainder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simple MVP for Tinder for Agents",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
